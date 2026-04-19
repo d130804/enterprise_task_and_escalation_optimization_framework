@@ -78,6 +78,11 @@ The framework can be implemented using:
 - hybrid approaches with human-in-the-loop
 
 Technology choices follow the decision logic, not the other way around.
+---
+
+## 📚 Additional Documentation
+- Task & Escalation Decision Criteria:  
+  docs/task-escalation-criteria.md
 
 ---
 
